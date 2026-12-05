@@ -1,3 +1,19 @@
+
+// Waking backend if it has slept due to inactivity
+async function wakeBackend() {
+  try {
+
+    await fetch('https://ethiodeploy.app', {
+      mode: 'no-cors',
+      cache: 'no-store',
+    });
+  } catch (err) {
+    
+  }
+}
+
+wakeBackend()
+
 // Loads each screen's HTML file and JS file ONCE, then switches screens without reloading.
 // URLs: index.html#home, index.html#grading, index.html#about
 (() => {
