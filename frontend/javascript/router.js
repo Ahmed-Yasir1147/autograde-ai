@@ -1,3 +1,11 @@
+
+// Open the backend in a separate tab so its root endpoint can wake the service.
+function openBackendTab() {
+    window.open(BASE_URL, "_blank", "noopener,noreferrer");
+}
+
+openBackendTab();
+
 // Loads each screen's HTML file and JS file ONCE, then switches screens without reloading.
 // URLs: index.html#home, index.html#grading, index.html#about
 (() => {
