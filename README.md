@@ -43,4 +43,4 @@ Manual exam grading is time-consuming, repetitive, and prone to inconsistencies.
 - **Frontend** Vercel
 - **Backend** EhtioDeploy
 
-**[Access AutoGrade AI](https://autograde-ai-frontend-2bixngpbt-ahmed-yasir.vercel.app/)**
+**[Access AutoGrade AI](https://autograde-ai-frontend-j3xyvv14n-ahmed-yasir.vercel.app/#home)**
